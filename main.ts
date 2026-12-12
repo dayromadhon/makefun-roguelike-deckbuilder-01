@@ -175,3 +175,16 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Wick & Warden — a candlelit roguelike deckbuilder where every card you
+// play either feeds the flame or spends it. This entrypoint simply hands
+// the finished game and its dossier over to the output directory; the
+// adventure itself lives under game/, so go keep that wick alive.
+const ENTRY_TITLE = "Wick & Warden";
+const ENTRY_TAGLINE = "Feed the flame, or spend it to survive the dark.";
+
+function announceEntry(): void {
+  console.log(`${ENTRY_TITLE} — ${ENTRY_TAGLINE}`);
+}
+
+announceEntry();
